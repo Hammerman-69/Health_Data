@@ -1,0 +1,281 @@
+Patient_ID,Age,Gender,Diagnosis,Treatment_Type,Hospital_Stay_Days,Cost,Outcome
+101,75,Female,Hypertension,Medication,2,"€6,773",Improved
+102,34,Male,Diabetes,Medication,8,"€4,543",Stable
+103,45,Female,Hypertension,Medication,7,€617,Stable
+104,65,Female,Stroke,Surgery,5,"€4,065",Critical
+105,39,Female,Stroke,Surgery,3,"€2,155",Improved
+106,24,Female,Hypertension,Medication,12,"€3,169",Improved
+107,31,Male,Asthma,Lifestyle,9,"€4,950",Improved
+108,59,Male,Asthma,Medication,3,"€1,161",Improved
+109,77,Male,Obesity,Lifestyle,7,"€1,582",Critical
+110,60,Male,Diabetes,Lifestyle,10,€925,Improved
+111,54,Female,Arthritis,Medication,10,"€5,230",Stable
+112,41,Male,Heart Disease,Surgery,11,"€6,467",Improved
+113,62,Female,Heart Disease,Physiotherapy,3,"€6,102",Stable
+114,50,Female,Arthritis,Lifestyle,2,€676,Critical
+115,34,Male,Asthma,Medication,2,"€5,004",Critical
+116,77,Male,Heart Disease,Surgery,6,"€1,163",Improved
+117,74,Male,Heart Disease,Rehabilitation,3,"€4,189",Critical
+118,54,Female,Obesity,Surgery,10,"€5,957",Improved
+119,77,Female,Obesity,Surgery,11,"€1,448",Improved
+120,56,Female,Heart Disease,Medication,2,"€6,681",Improved
+121,66,Male,Heart Disease,Rehabilitation,10,"€2,325",Stable
+122,53,Male,Diabetes,Lifestyle,11,"€2,762",Stable
+123,48,Male,Heart Disease,Medication,2,"€5,796",Stable
+124,29,Male,Hypertension,Medication,6,"€6,917",Critical
+125,56,Male,Heart Disease,Surgery,12,"€4,219",Critical
+126,25,Male,Arthritis,Medication,1,"€1,516",Critical
+127,58,Female,Diabetes,Lifestyle,1,"€3,624",Critical
+128,40,Non-Binary,Diabetes,Medication,3,€942,Stable
+129,64,Non-Binary,Stroke,Rehabilitation,6,"€2,320",Improved
+130,56,Male,Obesity,Lifestyle,6,"€6,990",Stable
+131,72,Female,Asthma,Medication,4,"€1,931",Improved
+132,80,Female,Arthritis,Physiotherapy,3,"€6,633",Stable
+133,72,Female,Stroke,Surgery,11,"€6,621",Improved
+134,45,Female,Heart Disease,Surgery,12,"€1,485",Improved
+135,73,Non-Binary,Stroke,Surgery,4,"€2,234",Stable
+136,22,Female,Heart Disease,Rehabilitation,4,"€2,426",Critical
+137,76,Female,Diabetes,Medication,6,"€2,882",Improved
+138,53,Female,Stroke,Surgery,6,"€5,855",Stable
+139,77,Female,Obesity,Surgery,1,"€1,544",Stable
+140,27,Male,Diabetes,Lifestyle,5,€913,Critical
+141,48,Female,Arthritis,Lifestyle,12,"€3,169",Critical
+142,33,Male,Asthma,Medication,7,"€5,323",Stable
+143,80,Male,Hypertension,Medication,1,"€4,859",Critical
+144,25,Female,Obesity,Lifestyle,6,"€4,133",Critical
+145,67,Male,Heart Disease,Rehabilitation,11,"€1,620",Stable
+146,41,Male,Asthma,Lifestyle,11,"€3,945",Stable
+147,33,Female,Obesity,Surgery,9,"€1,642",Stable
+148,78,Female,Obesity,Surgery,11,"€6,728",Improved
+149,74,Female,Asthma,Lifestyle,7,"€5,088",Improved
+150,71,Female,Heart Disease,Rehabilitation,4,"€4,121",Critical
+151,49,Female,Asthma,Lifestyle,8,"€4,219",Critical
+152,31,Female,Diabetes,Lifestyle,8,"€6,628",Critical
+153,61,Male,Hypertension,Medication,9,"€6,038",Critical
+154,40,Male,Heart Disease,Medication,4,"€6,111",Improved
+155,23,Male,Stroke,Rehabilitation,3,€800,Improved
+156,47,Male,Arthritis,Medication,2,"€4,330",Critical
+157,45,Female,Asthma,Medication,12,"€6,304",Stable
+158,65,Male,Arthritis,Physiotherapy,3,"€5,974",Improved
+159,32,Male,Stroke,Rehabilitation,7,"€2,392",Critical
+160,36,Female,Asthma,Lifestyle,1,"€5,166",Improved
+161,54,Male,Arthritis,Physiotherapy,8,"€6,068",Critical
+162,73,Male,Asthma,Lifestyle,8,"€5,618",Critical
+163,78,Male,Asthma,Lifestyle,9,"€4,252",Improved
+164,69,Male,Obesity,Surgery,8,"€2,723",Improved
+165,61,Male,Stroke,Surgery,9,"€4,569",Improved
+166,39,Female,Heart Disease,Physiotherapy,2,"€6,445",Improved
+167,26,Non-Binary,Heart Disease,Rehabilitation,6,"€5,024",Improved
+168,30,Non-Binary,Diabetes,Insulin,7,"€6,284",Critical
+169,42,Male,Diabetes,Insulin,7,"€3,939",Critical
+170,74,Female,Arthritis,Lifestyle,1,"€2,294",Stable
+171,75,Male,Arthritis,Medication,12,€760,Critical
+172,40,Male,Arthritis,Lifestyle,1,"€3,481",Stable
+173,68,Female,Stroke,Surgery,9,"€6,723",Critical
+174,38,Female,Stroke,Rehabilitation,8,"€2,397",Stable
+175,63,Male,Arthritis,Physiotherapy,7,"€3,353",Critical
+176,74,Male,Stroke,Surgery,12,"€1,952",Stable
+177,79,Female,Diabetes,Lifestyle,9,€820,Stable
+178,48,Female,Asthma,Medication,2,"€5,865",Improved
+179,37,Female,Stroke,Surgery,3,"€1,011",Stable
+180,42,Male,Heart Disease,Surgery,8,"€3,277",Stable
+181,51,Male,Heart Disease,Physiotherapy,5,"€1,270",Improved
+182,62,Male,Obesity,Lifestyle,6,"€2,436",Improved
+183,33,Female,Stroke,Rehabilitation,1,"€2,625",Improved
+184,51,Female,Asthma,Medication,4,"€1,634",Critical
+185,37,Female,Hypertension,Medication,8,"€6,330",Stable
+186,66,Female,Diabetes,Lifestyle,10,"€6,727",Improved
+187,58,Male,Stroke,Rehabilitation,5,"€1,485",Improved
+188,33,Female,Heart Disease,Physiotherapy,7,"€6,457",Improved
+189,70,Male,Asthma,Medication,2,"€6,311",Stable
+190,43,Male,Stroke,Rehabilitation,10,€936,Critical
+191,53,Male,Arthritis,Medication,6,"€1,164",Critical
+192,27,Male,Heart Disease,Medication,7,"€4,615",Stable
+193,48,Male,Heart Disease,Physiotherapy,12,"€1,853",Improved
+194,70,Female,Obesity,Surgery,10,"€5,008",Stable
+195,38,Male,Arthritis,Lifestyle,12,"€5,453",Stable
+196,77,Female,Stroke,Rehabilitation,2,"€2,884",Stable
+197,63,Female,Diabetes,Medication,10,"€5,599",Stable
+198,32,Female,Heart Disease,Medication,8,"€3,262",Stable
+199,38,Female,Diabetes,Medication,5,"€3,388",Critical
+200,54,Male,Obesity,Surgery,9,€683,Improved
+201,52,Female,Hypertension,Medication,12,"€3,929",Critical
+202,62,Female,Stroke,Rehabilitation,12,"€4,500",Critical
+203,39,Male,Arthritis,Lifestyle,1,"€1,362",Improved
+204,63,Female,Arthritis,Medication,4,"€3,108",Critical
+205,43,Female,Heart Disease,Physiotherapy,9,"€4,949",Stable
+206,50,Male,Obesity,Surgery,6,"€6,357",Stable
+207,67,Non-Binary,Heart Disease,Rehabilitation,4,"€1,588",Improved
+208,69,Male,Heart Disease,Medication,12,"€4,989",Critical
+209,51,Female,Diabetes,Insulin,4,"€6,650",Stable
+210,39,Male,Obesity,Surgery,2,"€2,190",Improved
+211,66,Female,Heart Disease,Surgery,5,€715,Critical
+212,56,Female,Diabetes,Medication,1,"€1,046",Stable
+213,52,Male,Obesity,Lifestyle,11,"€6,766",Improved
+214,51,Male,Stroke,Rehabilitation,10,"€2,929",Stable
+215,37,Female,Arthritis,Lifestyle,3,"€1,020",Stable
+216,25,Female,Hypertension,Medication,7,"€4,628",Critical
+217,72,Female,Obesity,Lifestyle,3,"€1,822",Critical
+218,56,Male,Heart Disease,Medication,4,"€1,570",Stable
+219,49,Male,Asthma,Medication,9,"€3,716",Stable
+220,60,Male,Heart Disease,Physiotherapy,5,"€5,258",Improved
+221,34,Non-Binary,Asthma,Medication,4,"€5,724",Stable
+222,32,Female,Obesity,Lifestyle,3,"€2,564",Critical
+223,49,Male,Hypertension,Medication,1,"€3,946",Critical
+224,35,Non-Binary,Asthma,Lifestyle,5,€867,Stable
+225,25,Female,Obesity,Surgery,12,"€4,319",Critical
+226,63,Female,Diabetes,Medication,11,"€5,431",Improved
+227,62,Male,Arthritis,Physiotherapy,9,"€2,441",Improved
+228,31,Male,Heart Disease,Surgery,2,"€1,088",Stable
+229,50,Female,Asthma,Lifestyle,8,"€1,618",Critical
+230,55,Female,Heart Disease,Physiotherapy,5,"€4,699",Stable
+231,77,Female,Arthritis,Physiotherapy,10,€926,Stable
+232,22,Female,Obesity,Surgery,10,"€2,651",Improved
+233,22,Female,Diabetes,Lifestyle,10,"€5,409",Critical
+234,69,Male,Stroke,Surgery,10,€929,Improved
+235,79,Female,Arthritis,Medication,11,"€4,222",Stable
+236,73,Male,Diabetes,Lifestyle,7,"€5,800",Stable
+237,42,Male,Hypertension,Medication,6,"€3,945",Stable
+238,47,Male,Obesity,Lifestyle,3,"€3,301",Critical
+239,73,Female,Arthritis,Lifestyle,11,"€3,880",Critical
+240,37,Female,Hypertension,Medication,2,"€3,176",Stable
+241,63,Female,Hypertension,Medication,9,€609,Critical
+242,54,Male,Arthritis,Lifestyle,1,"€2,136",Stable
+243,69,Female,Asthma,Lifestyle,11,"€4,221",Improved
+244,80,Male,Diabetes,Medication,9,"€1,673",Stable
+245,22,Male,Arthritis,Medication,8,"€1,594",Critical
+246,40,Female,Asthma,Medication,12,"€1,897",Critical
+247,74,Male,Hypertension,Medication,2,"€2,440",Improved
+248,52,Non-Binary,Arthritis,Physiotherapy,11,"€1,861",Critical
+249,51,Female,Heart Disease,Rehabilitation,7,"€4,552",Improved
+250,33,Male,Arthritis,Medication,3,"€3,742",Critical
+251,70,Male,Asthma,Medication,2,"€2,863",Stable
+252,67,Female,Heart Disease,Rehabilitation,1,"€2,917",Stable
+253,55,Female,Stroke,Surgery,3,"€4,258",Stable
+254,55,Female,Heart Disease,Rehabilitation,9,"€6,849",Stable
+255,36,Female,Arthritis,Lifestyle,4,"€6,313",Critical
+256,41,Female,Arthritis,Physiotherapy,7,€957,Critical
+257,63,Male,Arthritis,Medication,7,"€3,762",Critical
+258,53,Female,Diabetes,Medication,1,"€1,634",Critical
+259,54,Female,Heart Disease,Medication,8,"€1,416",Stable
+260,30,Female,Hypertension,Medication,7,"€5,963",Improved
+261,65,Female,Arthritis,Lifestyle,6,"€5,705",Stable
+262,75,Male,Obesity,Lifestyle,6,"€6,124",Critical
+263,77,Male,Arthritis,Lifestyle,11,"€6,487",Stable
+264,36,Female,Stroke,Rehabilitation,10,"€1,160",Critical
+265,26,Male,Obesity,Surgery,4,"€6,717",Stable
+266,65,Female,Hypertension,Medication,8,"€1,962",Stable
+267,39,Female,Hypertension,Medication,6,"€1,059",Stable
+268,54,Female,Heart Disease,Physiotherapy,3,"€2,600",Stable
+269,26,Male,Asthma,Medication,3,"€2,034",Critical
+270,36,Female,Stroke,Surgery,10,"€6,196",Stable
+271,61,Female,Asthma,Medication,4,"€4,377",Stable
+272,78,Female,Arthritis,Lifestyle,11,€676,Stable
+273,43,Female,Heart Disease,Surgery,2,"€4,218",Critical
+274,50,Male,Heart Disease,Physiotherapy,12,"€2,648",Stable
+275,36,Non-Binary,Diabetes,Medication,8,"€1,473",Stable
+276,65,Female,Asthma,Lifestyle,10,"€3,023",Stable
+277,57,Male,Hypertension,Medication,5,€666,Critical
+278,52,Male,Stroke,Rehabilitation,10,"€6,704",Stable
+279,35,Male,Stroke,Rehabilitation,10,"€3,486",Critical
+280,69,Female,Diabetes,Lifestyle,5,"€6,152",Critical
+281,78,Male,Stroke,Rehabilitation,11,"€1,395",Critical
+282,23,Male,Obesity,Lifestyle,5,"€4,211",Critical
+283,41,Female,Heart Disease,Surgery,2,"€3,017",Critical
+284,71,Male,Arthritis,Physiotherapy,4,"€1,682",Critical
+285,79,Female,Heart Disease,Rehabilitation,3,"€2,705",Stable
+286,72,Female,Stroke,Surgery,12,"€3,374",Improved
+287,35,Female,Arthritis,Physiotherapy,3,"€6,778",Critical
+288,26,Male,Obesity,Surgery,9,"€3,596",Stable
+289,50,Female,Hypertension,Medication,9,"€1,612",Stable
+290,73,Male,Obesity,Surgery,10,"€3,721",Critical
+291,51,Female,Heart Disease,Medication,11,"€2,515",Improved
+292,62,Male,Asthma,Lifestyle,10,"€2,413",Improved
+293,62,Female,Obesity,Surgery,12,"€3,075",Stable
+294,40,Female,Hypertension,Medication,1,€904,Stable
+295,29,Male,Hypertension,Medication,4,"€5,003",Stable
+296,65,Female,Arthritis,Lifestyle,11,"€6,687",Critical
+297,30,Female,Arthritis,Medication,12,"€6,552",Stable
+298,47,Male,Obesity,Lifestyle,8,"€5,643",Stable
+299,49,Female,Hypertension,Medication,4,"€4,232",Improved
+300,44,Female,Stroke,Surgery,2,"€6,217",Critical
+301,38,Female,Obesity,Surgery,1,"€3,861",Improved
+302,34,Male,Hypertension,Medication,2,"€6,029",Critical
+303,36,Female,Obesity,Lifestyle,1,"€3,332",Improved
+304,56,Male,Stroke,Rehabilitation,2,"€6,868",Improved
+305,70,Male,Asthma,Medication,4,"€3,291",Improved
+306,29,Male,Stroke,Rehabilitation,5,"€1,785",Critical
+307,76,Male,Heart Disease,Surgery,2,"€6,015",Improved
+308,58,Male,Diabetes,Insulin,6,"€2,549",Stable
+309,29,Female,Hypertension,Medication,5,"€1,029",Critical
+310,25,Male,Arthritis,Medication,2,"€6,708",Stable
+311,27,Female,Arthritis,Lifestyle,9,"€5,463",Stable
+312,67,Female,Asthma,Medication,10,€955,Critical
+313,22,Male,Asthma,Lifestyle,8,"€5,870",Improved
+314,27,Male,Arthritis,Lifestyle,7,"€6,220",Stable
+315,41,Female,Obesity,Surgery,2,"€1,261",Critical
+316,60,Male,Diabetes,Insulin,3,"€2,852",Critical
+317,54,Female,Asthma,Lifestyle,7,"€5,493",Stable
+318,27,Male,Arthritis,Medication,10,"€4,124",Critical
+319,77,Female,Hypertension,Medication,7,"€4,299",Improved
+320,47,Female,Arthritis,Lifestyle,8,"€3,866",Critical
+321,63,Male,Hypertension,Medication,7,"€3,160",Stable
+322,25,Female,Heart Disease,Surgery,11,"€4,485",Improved
+323,27,Male,Stroke,Rehabilitation,2,"€4,137",Critical
+324,24,Female,Obesity,Surgery,3,"€5,157",Critical
+325,47,Male,Asthma,Lifestyle,11,"€1,601",Stable
+326,39,Female,Stroke,Surgery,12,"€1,021",Critical
+327,53,Female,Heart Disease,Rehabilitation,2,"€5,334",Improved
+328,75,Female,Diabetes,Lifestyle,8,"€2,437",Improved
+329,38,Female,Heart Disease,Rehabilitation,2,"€6,847",Critical
+330,73,Female,Diabetes,Medication,9,"€6,886",Critical
+331,74,Male,Asthma,Medication,10,"€5,988",Critical
+332,65,Female,Heart Disease,Medication,3,"€2,838",Stable
+333,76,Male,Heart Disease,Rehabilitation,1,"€2,086",Improved
+334,68,Male,Asthma,Lifestyle,2,"€1,762",Critical
+335,34,Male,Hypertension,Medication,12,"€4,945",Stable
+336,44,Female,Arthritis,Lifestyle,6,"€1,889",Stable
+337,26,Male,Obesity,Surgery,10,"€5,484",Improved
+338,64,Female,Diabetes,Insulin,10,"€1,007",Improved
+339,52,Male,Heart Disease,Physiotherapy,11,"€4,073",Critical
+340,69,Female,Arthritis,Lifestyle,5,"€2,365",Critical
+341,39,Male,Hypertension,Medication,7,"€1,508",Critical
+342,40,Female,Obesity,Surgery,9,"€6,065",Improved
+343,21,Male,Diabetes,Medication,10,"€1,048",Improved
+344,37,Female,Heart Disease,Surgery,3,"€6,860",Stable
+345,68,Male,Heart Disease,Medication,1,"€4,674",Stable
+346,66,Male,Diabetes,Insulin,7,"€4,962",Improved
+347,76,Male,Asthma,Lifestyle,2,"€3,852",Critical
+348,79,Male,Hypertension,Medication,1,"€4,366",Improved
+349,57,Male,Stroke,Surgery,10,"€4,116",Stable
+350,46,Male,Obesity,Surgery,5,"€1,543",Improved
+351,74,Female,Heart Disease,Surgery,10,"€4,369",Critical
+352,36,Female,Heart Disease,Medication,7,"€1,467",Stable
+353,46,Male,Asthma,Lifestyle,9,"€1,244",Stable
+354,70,Male,Obesity,Surgery,4,"€3,328",Improved
+355,33,Non-Binary,Hypertension,Medication,9,"€4,777",Stable
+356,30,Female,Heart Disease,Surgery,4,"€1,442",Stable
+357,69,Non-Binary,Diabetes,Insulin,10,"€1,852",Critical
+358,50,Male,Hypertension,Medication,11,"€4,647",Critical
+359,62,Male,Stroke,Surgery,11,"€5,224",Critical
+360,30,Female,Asthma,Lifestyle,11,"€3,189",Stable
+361,40,Female,Hypertension,Medication,8,"€5,772",Stable
+362,25,Male,Asthma,Medication,6,"€4,756",Stable
+363,44,Female,Arthritis,Lifestyle,1,"€1,066",Stable
+364,53,Male,Hypertension,Medication,10,"€5,466",Stable
+365,78,Male,Arthritis,Medication,9,"€6,653",Improved
+366,41,Female,Arthritis,Medication,11,"€2,142",Critical
+367,49,Male,Arthritis,Medication,3,"€1,106",Improved
+368,53,Male,Stroke,Surgery,12,"€1,290",Critical
+369,49,Male,Diabetes,Insulin,4,"€6,396",Stable
+370,79,Male,Asthma,Medication,6,"€3,654",Stable
+371,59,Male,Arthritis,Lifestyle,6,"€6,161",Improved
+372,27,Female,Stroke,Surgery,2,"€3,300",Critical
+373,67,Male,Obesity,Surgery,5,"€2,664",Critical
+374,58,Male,Asthma,Medication,6,"€1,267",Critical
+375,65,Male,Diabetes,Medication,5,"€5,974",Critical
+376,26,Male,Arthritis,Physiotherapy,10,"€6,406",Stable
+377,73,Male,Asthma,Lifestyle,11,"€3,290",Improved
+378,48,Female,Obesity,Lifestyle,11,"€6,092",Critical
+379,32,Male,Heart Disease,Medication,6,"€3,130",Improved
+380,29,Male,Heart Disease,Physiotherapy,4,"€2,455",Improved
